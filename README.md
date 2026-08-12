@@ -17,7 +17,7 @@ Moreover, the STM32F103C8T6's ADC has a max clock of 14MHz, but its fastest tota
 
 ## Limitations
 - **2 channels maximum** — hard limit imposed by the F103 having exactly two ADC peripherals
-- **Bandwidth/sample rate ceiling** — 
+- **Bandwidth/sample rate ceiling** — 100kHz
 
 ### Display output:
 **Option A: Onboard LCD (ST7789 1.54" 240x240 SPI TFT)**
