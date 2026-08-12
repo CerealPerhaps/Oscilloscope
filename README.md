@@ -7,7 +7,7 @@ This project aims to build a functional 2-channel oscilloscope using an STM32F10
 ## Hardware
 - **MCU:** STM32F103C8T6
 - **Display:** TBD
-- **Signal source for calibration/testing: TBD
+- **Signal source for calibration/testing:** TBD
 
 
 ## Design decisions
